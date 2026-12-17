@@ -1,0 +1,1 @@
+(self.webpackChunkbrynamo_devfolio=self.webpackChunkbrynamo_devfolio||[]).push([[522],{8522:function(){}}]);
