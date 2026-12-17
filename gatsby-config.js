@@ -34,7 +34,6 @@ module.exports = {
         highlights: [
           'Head Playlist’s 10-engineer data platform org (doubled from 5), processing ~40 TB daily across a ~200 TB estate—Fivetran ingestion, dbt transformation, the Snowflake warehouse, and Databricks streaming—powering analytics for all five Playlist brands',
           'Shipped governed natural-language analytics over the Snowflake warehouse through a hosted AWS MCP gateway I architected—per-user OAuth identity propagation keeps RBAC and masking per person—opening self-serve data to ~1,000 employees with a 95% return rate',
-          'Built “TeamOS” myself with AI—Claude skills and agents that institutionalize how the team runs and how other teams work with us—balancing consistency, best practices, and speed',
         ],
       },
       {
