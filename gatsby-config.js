@@ -232,7 +232,6 @@ module.exports = {
         name: 'LinkedIn Experiment',
         description:
           'Does your photo matter on LinkedIn? Evaluating the impact of images in LinkedIn profile interest.',
-        link: 'https://github.com/brynamo/resume/blob/main/src/documents/linkedIn.pdf',
       },
       {
         name: 'Hydrobase',
